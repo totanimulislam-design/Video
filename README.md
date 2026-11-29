@@ -401,3 +401,25 @@ Every scene, transition, sound, animation and word must contribute to this goal.
 
 **DARUNNAZAT MODEL SCHOOL AND COLLEGE**  
 **ADMISSION CAMPAIGN 2027**
+
+---
+
+## 13. FINAL DELIVERY (Voice of Dhaka treatment)
+
+The delivered cut follows the archival treatment: sepia prints pinned on black mats,
+crimson ink annotations, gold type, sprocket rails, gate weave and a D-minor score —
+always over the institution's own photographs, with no generated faces or invented facts.
+
+| Deliverable | File | Spec |
+|---|---|---|
+| Master | `admission-campaign-2027-master.mp4` | 1920×1080 · 25 fps · 62.0 s · H.264 High / AAC 48 kHz stereo · −14 LUFS |
+| Vertical | `admission-campaign-2027-vertical.mp4` | 1080×1920 · 25 fps · 62.0 s, independently recomposed |
+| Thumbnail | `thumbnail.jpg` | 1280×720 |
+
+Build chain: `scripts/film_lib.py` (type, grade, print physics) → `scripts/render_film.py`
+(frames + encode) → `scripts/produce_score.py` (score, SFX, duck, loudness) →
+`scripts/make_thumbnail.py`. Scene-by-scene detail is in `storyboard.md`; the
+production script is `production-scripts.md`.
+
+Contact details remain the approved placeholders `[প্রতিষ্ঠানের ঠিকানা]` and
+`[অফিশিয়াল মোবাইল নম্বর]` until the institution supplies the real ones.

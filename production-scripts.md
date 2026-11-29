@@ -11,7 +11,7 @@
 **Target Audience:** Students and Parents  
 **Main Aspect Ratio:** 16:9 (`1920 × 1080`, 25 FPS, H.264 + AAC)  
 **Social Media Aspect Ratio:** 9:16 (`1080 × 1920`, 25 FPS, H.264 + AAC)  
-**Brand Palette:** Forest Green (`#071911` / `#143828`), Warm Gold (`#E8C266`), Crisp Ivory (`#FBF9F4`)
+**Visual Treatment:** Voice of Dhaka archival style — deep blacks, sepia/monochrome prints, crimson `#C6212A`, amber-gold `#D4A85C`, ivory `#EEE7D8`
 
 ---
 
@@ -56,12 +56,17 @@ The advertisement communicates the institution's commitment to combining:
 
 | Timecode | Duration | Scene | Verified Visual Source |
 |---|---:|---|---|
-| `00:00.0 – 00:07.0` | 7.0 sec | Scene 01 — Emotional Opening | `images/1.jpeg` (`IMG-01`) |
-| `00:07.0 – 00:15.8` | 8.8 sec | Scene 02 — Institution Introduction | `images/6.jpeg` (`IMG-06`, bottom stamp cropped) |
-| `00:15.8 – 00:27.0` | 11.2 sec | Scene 03 — Modern Quality Education | `images/4.jpeg` (`IMG-04`, bottom stamp cropped; 3A wide + 3B glide) |
-| `00:27.0 – 00:36.4` | 9.4 sec | Scene 04 — Islamic and Moral Values | `images/2.jpeg` (`IMG-02`) |
-| `00:36.4 – 00:46.6` | 10.2 sec | Scene 05 — Student Development & Achievement | `images/8.jpeg` → `images/7.jpeg` → `images/3.jpeg` |
-| `00:46.6 – 01:02.0` | 15.4 sec | Scene 06 — Admission Announcement 2027 | `images/10.jpeg` (`IMG-10`) + Emerald/Gold CTA Card |
+| `00:00.0 – 00:06.2` | 6.2 sec | Scene 01 — The Dream | `images/1.jpeg` (`IMG-01`) |
+| `00:06.2 – 00:07.3` | 1.1 sec | Stab 01 — The Institution | type-only |
+| `00:07.3 – 00:15.3` | 8.0 sec | Scene 02 — Archive Record (CRT) | `images/6.jpeg` (`IMG-06`, bottom stamp cropped) |
+| `00:15.3 – 00:16.1` | 0.8 sec | Stab 02 — The Classroom | type-only |
+| `00:16.1 – 00:26.5` | 10.4 sec | Scene 03 — The Evidence (3A full frame + 3B mat) | `images/4.jpeg` (`IMG-04`), `images/7.jpeg` print |
+| `00:26.5 – 00:27.2` | 0.7 sec | Stab 03 — The Values | type-only |
+| `00:27.2 – 00:36.0` | 8.8 sec | Scene 04 — The Values (4A photo + 4B plate) | `images/2.jpeg` (`IMG-02`) |
+| `00:36.0 – 00:36.7` | 0.7 sec | Stab 04 — The Proof | type-only |
+| `00:36.7 – 00:46.1` | 9.4 sec | Scene 05 — The Proof (5A/5B/5C) | `images/8.jpeg` → `images/7.jpeg` → `images/3.jpeg` |
+| `00:46.1 – 00:47.0` | 0.9 sec | Stab 05 — The Invitation | type-only |
+| `00:47.0 – 01:02.0` | 15.0 sec | Scene 06 — The Invitation (6A split frame + 6B end card) | `images/10.jpeg` (`IMG-10`) |
 
 *(Reserve duplicates `images/5.jpeg` and `images/9.jpeg` are excluded to avoid repetition.)*
 
@@ -69,90 +74,88 @@ The advertisement communicates the institution's commitment to combining:
 
 # 3. DETAILED EDITING & SYNC SCRIPT
 
-## SCENE 01 — EMOTIONAL OPENING
-**Timecode:** `00:00.0 – 00:07.0` | **Source:** `images/1.jpeg`
+## SCENE 01 — THE DREAM
+**Timecode:** `00:00.0 – 00:06.2` | **Source:** `images/1.jpeg`
 
-- **00:00.0 – 00:01.3:** Fade in from deep forest black (`#071911`) onto the two boys at the red play slide in front of the school mural. Very slow cinematic push-in. Soft D-major acoustic piano & warm ambient swell begin.
-- **00:01.30 – 00:05.76:**
-  - **Voiceover:** "প্রতিটি শিশুর হৃদয়ে লুকিয়ে থাকে একটি সুন্দর ভবিষ্যতের স্বপ্ন।"
-  - **On-Screen Text (`00:01.6 – 00:06.4`):** Gold hairline reveal + `"প্রতিটি স্বপ্নের একটি সুন্দর শুরু আছে..."`
-- **00:06.15 – 00:07.0:** `0.85s` smooth cross-dissolve into Scene 02.
-
----
-
-## SCENE 02 — INSTITUTION INTRODUCTION
-**Timecode:** `00:07.0 – 00:15.8` | **Source:** `images/6.jpeg` (cropped above `Mamun | 2025.11.24`)
-
-- **00:07.0 – 00:15.8:** Smooth downward tilt revealing the `"DARUNNAZAT MODEL SCHOOL AND COLLEGE"` mural down across the student group on the turf (recomposed in 9:16 above a dedicated emerald title panel).
-- **00:07.30 – 00:15.20:**
-  - **Voiceover:** "সেই স্বপ্নকে সঠিক পথে এগিয়ে নিতে প্রয়োজন আধুনিক শিক্ষা, সুন্দর পরিবেশ ও সঠিক দিকনির্দেশনা।"
-- **On-Screen Text (`00:08.8 – 00:15.2`):** Sleek emerald-gold lower-third panel:
-  - `ADMISSION CAMPAIGN 2027`
-  - `DARUNNAZAT MODEL SCHOOL AND COLLEGE`
-  - `দারুননাজাত মডেল স্কুল অ্যান্ড কলেজ`
-- **Audio:** Bowed cello and warm strings swell softly beneath the piano.
-- **00:14.95 – 00:15.8:** `0.85s` cross-dissolve into Scene 03.
+- **00:00.0 – 00:01.6:** Fade up from black onto the two boys at the red play slide in front of the school mural. Sepia archival grade, sprocket rails, vignette, gate weave, dust. Camera pushes from `1.24×` to `1.02×`.
+- **00:01.30 – 00:05.76:** **Voiceover:** "প্রতিটি শিশুর হৃদয়ে লুকিয়ে থাকে একটি সুন্দর ভবিষ্যতের স্বপ্ন।"
+- **00:02.6 – 00:06.0:** Lower third staggers in — প্রতিটি শিশুর হৃদয়ে লুকিয়ে থাকে / একটি সুন্দর ভবিষ্যতের স্বপ্ন — with a crimson ink ring around **স্বপ্ন** at `05.0 s`.
+- **Audio:** solo felt piano motif, dark pad, projector clicks.
 
 ---
 
-## SCENE 03 — MODERN QUALITY EDUCATION
-**Timecode:** `00:15.8 – 00:27.0` | **Source:** `images/4.jpeg` (cropped at `y <= 0.89` removing device stamp)
+## STAB 01 — THE INSTITUTION (`00:06.2 – 00:07.3`)
+Outlined Bebas `01`, hairline sweep, `THE INSTITUTION` / প্রতিষ্ঠান / `ADMISSION CAMPAIGN 2027`. Sub drop on the entry cut.
 
-- **Shot 3A (`00:15.8 – 00:20.8`):** Slow forward dolly-in on the bright green classroom in session (9:16 focuses on girls writing at desks).
+---
+
+## SCENE 02 — THE ARCHIVE RECORD
+**Timecode:** `00:07.3 – 00:15.3` | **Source:** `images/6.jpeg` (cropped above the `Mamun | 2025.11.24` stamp)
+
+- **00:07.3 – 00:15.3:** The group photograph plays inside a CRT monitor — green phosphor, scanlines, bezel label `CRT 04 · ARCHIVE 2025`, caption `THE COURTYARD · 2025`. To its right: `ARCHIVE RECORD · DHAKA`, then `DARUNNAZAT MODEL SCHOOL / AND COLLEGE` in Bebas with the Bengali name beneath, `ADMISSION CAMPAIGN 2027`, the tagline, and a red archive seal that stamps in at `09.0 s`.
+- **00:07.30 – 00:15.20:** **Voiceover:** "সেই স্বপ্নকে সঠিক পথে এগিয়ে নিতে প্রয়োজন আধুনিক শিক্ষা, সুন্দর পরিবেশ ও সঠিক দিকনির্দেশনা।"
+- **Audio:** Bb pad + low strings enter under the piano.
+
+---
+
+## STAB 02 — THE CLASSROOM (`00:15.3 – 00:16.1`)
+
+---
+
+## SCENE 03 — THE EVIDENCE
+**Timecode:** `00:16.1 – 00:26.5` | **Sources:** `images/4.jpeg`, `images/7.jpeg`
+
+- **3A (`00:16.1 – 00:20.6`, `4.jpeg`):** Full-frame dolly-in on the classroom in session, cropped above the Redmi watermark. Eyebrow `MODERN QUALITY EDUCATION`, headline শিক্ষা শুধু পাঠ্যবইয়ের পাতায় / সীমাবদ্ধ নয়।
   - **Voiceover (`00:16.10 – 00:20.6`):** "আমরা বিশ্বাস করি, শিক্ষা শুধু পাঠ্যবইয়ের পাতায় সীমাবদ্ধ নয়।"
-  - **On-Screen Text (`00:16.2 – 00:20.5`):** `MODERN QUALITY EDUCATION` / `আধুনিক ও মানসম্পন্ন শিক্ষা`
-- **Shot 3B (`00:20.8 – 00:27.0`):** `0.65s` cross-dissolve into smooth horizontal classroom pan across students writing (9:16 focuses on boys writing at desks).
+- **3B (`00:20.6 – 00:26.5`):** Cut to the cutting mat. `card_class` print at `0.285 W / 0.585 H` ringed in crimson on the classroom (source 0.635, 0.640) with `CLASS IN SESSION · 2025`; the month-wall print at `0.655 W / 0.43 H` ringed on the rainbow plaque (0.497, 0.742) with `হাতে-গড়া / আত্মবিশ্বাস` and `HANDMADE · FLOWERS & RAINBOW`.
   - **Voiceover (`00:20.9 – 00:26.44`):** "জ্ঞান, চিন্তাশক্তি ও সৃজনশীলতার বিকাশেই তৈরি হয় আগামীর সম্ভাবনা।"
-  - **On-Screen Text (`00:20.9 – 00:26.3`):** Sequential minimal kinetic reveal: `জ্ঞান  •  চিন্তাশক্তি  •  সৃজনশীলতা`
-- **00:26.15 – 00:27.0:** `0.85s` cross-dissolve into Scene 04.
+  - **On-screen:** জ্ঞান · KNOWLEDGE, চিন্তাশক্তি · IMAGINATION, সৃজনশীলতা · CREATIVITY revealed sequentially.
+- **Audio:** Gm–A7 movement, paper rustle at the cut.
 
 ---
 
-## SCENE 04 — ISLAMIC AND MORAL EDUCATION
-**Timecode:** `00:27.0 – 00:36.4` | **Source:** `images/2.jpeg`
-
-- **00:27.0 – 00:36.4:** Very slow push-in and subtle downward glide on the teacher steadying children on the slide while the girl in the purple hijab smiles warmly (full headroom preserved for teacher's white cap).
-- **00:27.20 – 00:35.96:**
-  - **Voiceover:** "পাশাপাশি ইসলামী আদর্শ, নৈতিক মূল্যবোধ, শিষ্টাচার ও মানবিক গুণাবলিতে শিক্ষার্থীদের গড়ে তোলার প্রত্যয় আমাদের।"
-- **On-Screen Text:**
-  - `00:27.3 – 00:31.3`: `ISLAMIC & MORAL VALUES` / `ইসলামী আদর্শ ও নৈতিক মূল্যবোধ`
-  - `00:31.5 – 00:35.8`: `নৈতিকতা  |  শিষ্টাচার  |  মানবিক মূল্যবোধ`
-- **Audio:** Sincere emotional strings & cello counter-melody.
-- **00:35.55 – 00:36.4:** `0.85s` cross-dissolve into Scene 05.
+## STAB 03 — THE VALUES (`00:26.5 – 00:27.2`)
 
 ---
 
-## SCENE 05 — STUDENT DEVELOPMENT
-**Timecode:** `00:36.4 – 00:46.6` | **Sources:** `images/8.jpeg` → `images/7.jpeg` → `images/3.jpeg`
+## SCENE 04 — THE VALUES
+**Timecode:** `00:27.2 – 00:36.0` | **Source:** `images/2.jpeg`
 
-- **Beat 5A (`00:36.4 – 00:40.1` — `images/8.jpeg`):** Gentle push-in on the `"2nd"` Academic Excellence trophy handover (9:16 framed window with ambient backdrop).
-  - **On-Screen Text (`00:36.7 – 00:39.8`):** `STUDENT ACHIEVEMENT` / `প্রতিভার বিকাশ`
-- **Beat 5B (`00:40.1 – 00:43.5` — `images/7.jpeg`):** Slow pan across the five girls holding flowers & handmade rainbow craft (right-edge yellow prop excluded).
-  - **On-Screen Text (`00:40.3 – 00:43.2`):** `CREATIVITY & CONFIDENCE` / `আত্মবিশ্বাস ও সৃজনশীলতা`
-- **Beat 5C (`00:43.5 – 00:46.6` — `images/3.jpeg`):** Smooth upward tilt across the children on the play slide & rainbow mural.
-  - **On-Screen Text (`00:43.7 – 00:46.2`):** `JOYFUL LEARNING` / `আনন্দময় শিক্ষাজীবন`
-- **Voiceover across Scene 05 (`00:36.65 – 00:46.08`):**
-  "পড়াশোনার পাশাপাশি প্রতিভা বিকাশ, আত্মবিশ্বাস ও আনন্দময় শিক্ষাজীবনের মধ্য দিয়ে প্রতিটি শিশুকে এগিয়ে নেওয়ার প্রত্যাশা।"
-- **Audio:** Uplifting orchestral rhythm & delicate shaker/kick pulse enter smoothly.
+- **4A (`00:27.2 – 00:31.5`):** Slow push-in on the teacher steadying a smiling girl in the purple hijab, headroom kept for his white cap. `ISLAMIC & MORAL VALUES` / ইসলামী আদর্শ ও নৈতিক মূল্যবোধ.
+  - **Voiceover (`00:27.20 – 00:31.3`):** "পাশাপাশি ইসলামী আদর্শ, নৈতিক মূল্যবোধ, শিষ্টাচার ও মানবিক গুণাবলিতে…"
+- **4B (`00:31.5 – 00:36.0`):** The photograph pulls back behind a dark plate; values list reveals line by line — **নৈতিকতা** MORALITY, **শিষ্টাচার** ETIQUETTE, **মানবিকতা** HUMANITY, each with a crimson tick.
+  - **Voiceover (`00:31.3 – 00:35.96`):** "…শিক্ষার্থীদের গড়ে তোলার প্রত্যয় আমাদের।"
+- **Audio:** A7 tension, sparse heartbeat.
 
 ---
 
-## SCENE 06 — ADMISSION ANNOUNCEMENT 2027
-**Timecode:** `00:46.6 – 01:02.0` | **Source:** `images/10.jpeg`
+## STAB 04 — THE PROOF (`00:36.0 – 00:36.7`)
 
-- **Phase 6A (`00:46.6 – 00:51.4`):** Slow cinematic pull-out of the eight girls in green uniforms, white hijabs, and navy emblem caps.
+---
+
+## SCENE 05 — THE PROOF
+**Timecode:** `00:36.7 – 00:46.1` | **Sources:** `images/8.jpeg` → `images/7.jpeg` → `images/3.jpeg`
+
+- **5A (`00:36.7 – 00:40.3`, `8.jpeg`):** The award handover as a pinned print with archival photo corners on an ink wall; crimson ring on the documented `2nd` plaque (source 0.508, 0.632), caption `THE AWARD · 2ND`. `প্রতিভার / স্বীকৃতি`, kicker `STUDENT ACHIEVEMENT`.
+- **5B (`00:40.3 – 00:43.7`, `7.jpeg`):** Two prints — the five girls with handmade paper flowers, and the rainbow artwork ringed at the plaque — with `THE AWARD` style captions `HANDMADE · FLOWERS & RAINBOW` and `হাতে-গড়া / আত্মবিশ্বাস`.
+- **5C (`00:43.7 – 00:46.1`, `3.jpeg`):** The joyful queue at the slides in sepia, film burn into the stab.
+- **Voiceover across the scene (`00:36.65 – 00:46.08`):** "পড়াশোনার পাশাপাশি প্রতিভা বিকাশ, আত্মবিশ্বাস ও আনন্দময় শিক্ষাজীবনের মধ্য দিয়ে প্রতিটি শিশুকে এগিয়ে নেওয়ার প্রত্যাশা।"
+- **Audio:** Riser at `44.0 s`, fuller strings.
+
+---
+
+## STAB 05 — THE INVITATION (`00:46.1 – 00:47.0`)
+
+---
+
+## SCENE 06 — THE INVITATION
+**Timecode:** `00:47.0 – 01:02.0` | **Source:** `images/10.jpeg`
+
+- **6A (`00:47.0 – 00:51.9`):** Split frame — the girls in green uniforms, white hijabs and navy emblem caps against the space backdrop (used strictly as a portrait backdrop). `ADMISSION CAMPAIGN 2027`, **ভর্তি চলছে**, ২০২৭ শিক্ষাবর্ষ, the sub-line, and an index block `01 ADMISSION OPEN` / `02 ACADEMIC YEAR` / `03 GET IN TOUCH`.
   - **Voiceover (`00:47.00 – 00:51.54`):** "আপনার সন্তানের সুন্দর আগামী গড়ার যাত্রায় আমাদের সঙ্গে থাকুন।"
-  - **On-Screen Text (`00:46.9 – 00:51.2`):** Gold pill badge `ভর্তি চলছে  •  ২০২৭ শিক্ষাবর্ষ` + subline `আপনার সন্তানের সুন্দর আগামী গড়ার যাত্রায় আমাদের সঙ্গে থাকুন`
-- **Phase 6B (`00:51.4 – 01:02.0`):** Rich translucent Forest Emerald end-card with delicate golden frame (in 9:16, cleanly anchored beneath the feathered student portrait).
+- **6B (`00:51.9 – 01:02.0`):** End card on paper-black with a gold frame that draws itself: outlined `2027`, **ভর্তি চলছে — ২০২৭ শিক্ষাবর্ষ**, `DARUNNAZAT MODEL SCHOOL AND COLLEGE` + Bengali name, the tagline, and the approved placeholders `[প্রতিষ্ঠানের ঠিকানা] · [অফিশিয়াল মোবাইল নম্বর]` under ADDRESS / CONTACT with `TO BE COMPLETED BEFORE BROADCAST`. Slow breathing push.
   - **Voiceover (`00:51.85 – 00:59.49`):** "দারুননাজাত মডেল স্কুল অ্যান্ড কলেজে ২০২৭ শিক্ষাবর্ষে ভর্তি কার্যক্রমের বিস্তারিত জানতে আজই যোগাযোগ করুন।"
-  - **On-Screen Text:**
-    - `ভর্তি চলছে  —  ২০২৭ শিক্ষাবর্ষ`
-    - `DARUNNAZAT MODEL SCHOOL AND COLLEGE`
-    - `দারুননাজাত মডেল স্কুল অ্যান্ড কলেজ`
-    - `ঠিকানা: [প্রতিষ্ঠানের ঠিকানা]`
-    - `যোগাযোগ: [অফিশিয়াল মোবাইল নম্বর]`
-    - Spotlight Reveal (`00:55.8 – 01:02.0`): **“আধুনিক শিক্ষায় আলোকিত, ইসলামী আদর্শে সমৃদ্ধ।”**
-- **00:59.2 – 01:02.0:** Final Dmaj9 musical resolution & smooth fade to deep forest black (`01:00.8 – 01:02.0`).
+- **Audio:** Climax pad, riser `53.6 s`, tape-stop `60.7 s`, dip to black.
 
 ---
 
@@ -178,35 +181,39 @@ The advertisement communicates the institution's commitment to combining:
 
 # 5. VOICEOVER PERFORMANCE & MASTERING SPECS
 
-- **Narrator Profile:** Warm, confident masculine Bangladeshi Bengali voice (`voice-00`).
+- **Narrator Profile:** Warm, confident masculine Bangladeshi Bengali voice, recorded at `62.0 s` (`voiceover-bengali.wav`).
 - **Audio Format:** 48,000 Hz, 16-bit PCM (`voiceover-bengali.wav`).
-- **Processing Chain:** 85 Hz high-pass filter, gentle 180 Hz warmth, 3.2 kHz vocal clarity boost, gentle 2.4:1 broadcast compression, loudness normalized to `-15.5 LUFS` (peak limited to `-1.5 dBTP`).
+- **Processing Chain:** the supplied narration is used as delivered (`×0.92` in the final mix); the score/SFX bus is ducked beneath it and the print master is normalised to `-14.0 LUFS` integrated / `-1.5 dBTP` true peak.
 
 ---
 
 # 6. MUSIC AND SOUND DESIGN TIMELINE
 
-Original 62-second D-major orchestral film score synthesized at 75 BPM (`scripts/produce_audio.py`) with grand piano, bowed strings/cello ensemble, harp shimmer accents, subtle percussion, and stereo concert-hall convolution reverb:
+Original 62-second D-minor archive score generated by `scripts/produce_score.py` at 48 kHz:
+felt piano motif, sustained pads (Dm–Bb–F–Gm–A7 → Dm resolve), bowed strings, sub pulse
+from `36.45 s`, projector clicks, risers at `44.0 s` and `53.6 s`, heartbeats, paper
+rustles, a sub drop on every chapter stab and a tape-stop `60.7–61.5 s`.
 
 | Timecode | Musical Arrangement & SFX |
 |---|---|
-| `00:00.0 – 00:07.0` | Tender solo piano (`Dmaj9 → A/C#`) + soft ambient swell (`AUD-03`) |
-| `00:07.0 – 00:15.8` | Cello & string ensemble enter (`Bm7 → Gmaj7`) + gentle harp shimmer (`AUD-04`) |
-| `00:15.8 – 00:27.0` | Bright piano patterns + soaring string harmonies (`D/F# → Gmaj7 → A`) |
-| `00:27.0 – 00:36.4` | Heartfelt emotional strings & warm cello counter-melody (`Em7 → Asus4 → A`) |
-| `00:36.4 – 00:46.6` | Uplifting chord build (`G → A → Bm7`) + subtle soft orchestral pulse & brush shaker |
-| `00:46.6 – 00:59.2` | Inspirational climax (`G → A → D/F#`) + crystal harp shimmer on CTA reveal (`AUD-05`) |
-| `00:59.2 – 01:02.0` | Serene `Dmaj9` chord resolution & smooth fade to silence |
+| `00:00.0 – 00:06.2` | Solo felt piano motif over a dark pad + projector clicks |
+| `00:06.2 – 00:15.3` | Sub drop on the stab; Bb pad and low strings enter |
+| `00:15.3 – 00:26.5` | Gm–A7 movement, piano motif doubled an octave, paper rustle |
+| `00:26.5 – 00:36.0` | A7 tension, sparse heartbeat under the values plate |
+| `00:36.0 – 00:46.1` | Riser `44.0 s`, fuller strings on the proof beats |
+| `00:46.1 – 00:59.2` | Climax pad, riser `53.6 s` under the end card, wide strings |
+| `00:59.2 – 01:02.0` | Tape-stop `60.7 s`, tail to silence |
 
-- **Sidechain Ducking & Final Mix:** Music dynamically ducks under narration (`~ -9 dB`) and swells gently during breathing gaps (`-14 LUFS` integrated, `-1.5 dBTP` ceiling).
+- **Sidechain Ducking & Final Mix:** The music/SFX bus is ducked by a 300 ms RMS envelope of the narration (depth `0.68`), then mastered to `-14.0 LUFS` integrated and `-1.5 dBTP` true peak; the narration sits on top at `×0.92`.
 
 ---
 
 # 7. TEXT AND GRAPHICS GUIDELINES
 
-- **Bengali Shaping:** HarfBuzz (`uharfbuzz`) + FreeType (`freetype-py`) at 2× supersampling using static weights instantiated from `fonts/NotoSansBengali.ttf` (`Regular`, `Medium`, `SemiBold`, `Bold`, `ExtraBold`).
-- **Latin Typography:** `Cormorant Garamond` (institutional serif) & `Plus Jakarta Sans` (tracked eyebrows).
-- **Legibility:** Smooth dark emerald gradient lower-third scrims and subtle drop shadows maintain crisp readability over bright uniforms and daylight scenes in both 16:9 and 9:16.
+- **Bengali Shaping:** HarfBuzz (`uharfbuzz`) + FreeType (`freetype-py`) at 2× supersampling with **Hind Siliguri** (`Regular`, `Medium`, `SemiBold`, `Bold`) from `fonts/`.
+- **Latin Typography:** **Bebas Neue** for display numerals and institutional name, **Montserrat** (`Medium`–`ExtraBold`) for tracked eyebrows and captions.
+- **Text safety:** all typography is composited in post over the photographs — no image model ever renders Bengali. Contact details use the approved placeholders `[প্রতিষ্ঠানের ঠিকানা]` and `[অফিশিয়াল মোবাইল নম্বর]`.
+- **Legibility:** sepia archival prints sit on hard black mats, so ivory type and crimson annotations stay crisp in both 16:9 and 9:16 without scrims over faces.
 
 ---
 
@@ -215,7 +222,7 @@ Original 62-second D-major orchestral film score synthesized at 75 BPM (`scripts
 - [x] Timeline verified at 62.00 seconds (`1550` frames @ `25 FPS`).
 - [x] Every scene follows the verified storyboard and inspected source assets.
 - [x] Voiceover timing synced cleanly to every scene cut.
-- [x] All 8 selected photographs authentic; faces, uniforms, hijabs, and caps 100% preserved.
+- [x] All selected photographs authentic; faces, uniforms, hijabs, and caps 100% preserved.
 - [x] Duplicate frames (`5.jpeg`, `9.jpeg`) excluded; camera watermarks (`4.jpeg`, `6.jpeg`) and edge prop (`7.jpeg`) cropped out.
 - [x] Bengali typography, conjuncts, institution name, admission year, and user-approved placeholders verified visually across all scenes.
 - [x] Master loudness verified at `-14 LUFS` (`H.264` + `AAC 48kHz`).
@@ -235,7 +242,7 @@ Original 62-second D-major orchestral film score synthesized at 75 BPM (`scripts
 
 ### Additional Deliverables
 - `voiceover-bengali.wav` — Mastered 48 kHz Bengali narration track
-- `thumbnail.jpg` — `1920 × 1080` Promotional video thumbnail
+- `thumbnail.jpg` — `1280 × 720` promotional thumbnail (same type system and grade)
 
 ---
 

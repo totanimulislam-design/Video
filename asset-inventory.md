@@ -17,7 +17,7 @@
 | Verification method | Every file opened, inspected and described individually; dimensions and embedded watermarks recorded |
 | Related documents | `README.md`, `storyboard.md`, `production-scripts.md`, `ai-animation-prompts.md` |
 
-> **Status:** Image filenames and image content are **verified** (Section 2). Missing brand, contact and permission items are tracked in Section 8 and Section 9.
+> **Status:** Image filenames and image content are **verified** (Section 2). Final treatment: Voice of Dhaka archival style (sepia prints on black mats, crimson ink annotations, gold type) — see `storyboard.md`. Missing brand, contact and permission items are tracked in Section 8 and Section 9.
 
 ---
 

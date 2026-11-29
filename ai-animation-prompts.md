@@ -34,7 +34,7 @@ Every source file in `images/` depicts real students and institutional represent
 
 ### IMAGE 01 — TWO BOYS AT PLAY SLIDE IN FRONT OF MURAL
 **Source File:** `images/1.jpeg` (`1600×1200`, 4:3)  
-**Assigned Scene:** Scene 01 — Emotional Opening (`00:00.0 – 00:07.0`)  
+**Assigned Scene:** Scene 01 — The Dream (`00:00.0 – 00:06.2`)  
 **Creative Purpose:** Open with immediate emotional warmth, innocence, and parental connection.
 
 **Camera & Motion Direction:** Slow, eased cinematic push-in toward the front boy in the cream embroidered panjabi while keeping the second boy and the `"DARUNNAZAT MODEL SCHOOL AND COLLEGE"` rainbow mural framed clearly behind them.
@@ -48,7 +48,7 @@ Every source file in `images/` depicts real students and institutional represent
 
 ### IMAGE 02 — TEACHER STEADYING CHILDREN ON SLIDE
 **Source File:** `images/2.jpeg` (`1200×1600`, 3:4)  
-**Assigned Scene:** Scene 04 — Islamic & Moral Values (`00:27.0 – 00:36.4`)  
+**Assigned Scene:** Scene 04 — The Values (`00:27.2 – 00:36.0`)  
 **Creative Purpose:** Communicate genuine warmth, supervision, kindness, and respectful character.
 
 **Camera & Motion Direction:** Gentle slow push-in and slight downward glide preserving the bearded teacher's white cap and smiling expression at top while framing the smiling girl in the purple hijab and younger children on the slide.
@@ -62,7 +62,7 @@ Every source file in `images/` depicts real students and institutional represent
 
 ### IMAGE 03 — WIDE PLAY-AREA SESSION
 **Source File:** `images/3.jpeg` (`1200×1600`, 3:4)  
-**Assigned Scene:** Scene 05C — Student Development / Joyful Learning (`00:43.5 – 00:46.6`)  
+**Assigned Scene:** Scene 05C — The Proof / Joy (`00:43.7 – 00:46.1`)  
 **Creative Purpose:** Highlight joyful campus life and positive student engagement.
 
 **Camera & Motion Direction:** Smooth upward tilt reveal across the children on the slide up toward the rainbow and `"DARUNNAZAT MODEL SCHOOL AND COLLEGE"` mural (in 16:9) / full vertical portrait framing (in 9:16).
@@ -76,7 +76,7 @@ Every source file in `images/` depicts real students and institutional represent
 
 ### IMAGE 04 — CLASSROOM IN SESSION
 **Source File:** `images/4.jpeg` (`1600×1200`, 4:3 — **crop bottom 11% to remove `REDMI 10 2022` watermark**)  
-**Assigned Scene:** Scene 03 — Modern Quality Education (`00:15.8 – 00:27.0`)  
+**Assigned Scene:** Scene 03 — The Evidence (`00:16.1 – 00:26.5`)  
 **Creative Purpose:** Present focused academic learning in a bright classroom environment.
 
 **Camera & Motion Direction:** Two-beat sequence: `3A` wide establishing dolly-in (`00:15.8–00:20.8`), followed by `3B` gentle horizontal pan across girls and boys writing in notebooks (`00:20.8–00:27.0`). Crop bottom device stamp cleanly before motion.
@@ -99,7 +99,7 @@ Every source file in `images/` depicts real students and institutional represent
 
 ### IMAGE 06 — CLEAN GROUP PORTRAIT BEFORE SCHOOL MURAL
 **Source File:** `images/6.jpeg` (`868×1156`, 3:4 — **crop bottom `Mamun | 2025.11.24` watermark**)  
-**Assigned Scene:** Scene 02 — Institutional Identity (`00:07.0 – 00:15.8`)  
+**Assigned Scene:** Scene 02 — The Archive Record (`00:07.3 – 00:15.3`)  
 **Creative Purpose:** Establish the school community together beneath the official school name mural.
 
 **Camera & Motion Direction:** Smooth downward tilt revealing the `"DARUNNAZAT MODEL SCHOOL AND COLLEGE"` mural and rainbow down across all standing and sitting students, stopping cleanly above the bottom timestamp (`y <= 0.84` in 16:9, `y <= 0.88` in 9:16). **Still-image sub-pixel camera motion is strictly preferred over AI video synthesis** so every child's small face stays 100% distortion-free.
@@ -113,7 +113,7 @@ Every source file in `images/` depicts real students and institutional represent
 
 ### IMAGE 07 — FIVE GIRLS WITH FLOWERS & CREATIVE CRAFTS
 **Source File:** `images/7.jpeg` (`1600×900`, 16:9 — **crop right edge `x > 0.86` to remove yellow prop**)  
-**Assigned Scene:** Scene 05B — Creativity & Confidence (`00:40.1 – 00:43.5`)  
+**Assigned Scene:** Scene 05B — Handmade print (`00:40.3 – 00:43.7`)  
 **Creative Purpose:** Showcase student creativity, handmade crafts, and confident poise.
 
 **Camera & Motion Direction:** Gentle horizontal drift across the five girls holding floral arrangements, rainbow craft plate, and greeting card while keeping the right-edge prop completely outside the crop window.
@@ -127,7 +127,7 @@ Every source file in `images/` depicts real students and institutional represent
 
 ### IMAGE 08 — PRIZE-GIVING CEREMONY
 **Source File:** `images/8.jpeg` (`1600×1066`, 3:2)  
-**Assigned Scene:** Scene 05A — Student Achievement (`00:36.4 – 00:40.1`)  
+**Assigned Scene:** Scene 05A — The Award print (`00:36.7 – 00:40.3`)  
 **Creative Purpose:** Present documented academic achievement and recognition.
 
 **Camera & Motion Direction:** Gentle slow push-in centering on the student in white hijab receiving the `"2nd"` Academic Excellence plaque from the institutional representative, preserving the flower arrangements and trophies on the table.
@@ -150,7 +150,7 @@ Every source file in `images/` depicts real students and institutional represent
 
 ### IMAGE 10 — EIGHT GIRLS BEFORE COSMIC BACKDROP (CLOSING HERO)
 **Source File:** `images/10.jpeg` (`2048×1536`, 4:3 — highest resolution)  
-**Assigned Scene:** Scene 06 — Admission Call to Action 2027 (`00:46.6 – 01:02.0`) & Promotional Thumbnail (`thumbnail.jpg`)  
+**Assigned Scene:** Scene 06 — The Invitation (`00:47.0 – 01:02.0`) & Promotional Thumbnail (`thumbnail.jpg`)  
 **Creative Purpose:** Deliver a crisp, dignified, confident closing frame leading into the 2027 admission invitation.
 
 **Camera & Motion Direction:** Smooth cinematic pull-out revealing all eight girls in green uniforms, white hijabs, and emblem navy caps before transitioning gracefully into the Forest Green & Warm Gold institutional CTA screen. Treat the space wall solely as a decorative photo backdrop.

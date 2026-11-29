@@ -1,205 +1,142 @@
-# STORYBOARD
+# STORYBOARD — VOICE OF DHAKA TREATMENT
 
 ## Darunnazat Model School and College
-### Admission Campaign 2027
+### Admission Campaign 2027 · 62-second film
 
-**Project Type:** Educational Institution Promotional Film  
-**Final Duration:** 62 Seconds (`00:00–01:02`)  
-**Primary Language:** Bengali  
-**Main Aspect Ratio:** 16:9 (`1920 × 1080`, 25 FPS)  
-**Vertical Social Version:** 9:16 (`1080 × 1920`, 25 FPS)  
-**Target Audience:** Students and Parents  
-**Creative Style:** Cinematic, Emotional, Inspirational, Premium Educational Brand Film  
-**Visual Brand Palette:** Forest Green (`#071911` / `#143828`), Warm Gold (`#E8C266`), Crisp Ivory (`#FBF9F4`)
+**Duration:** `00:00–01:02` (62.0 s, 1550 frames)
+**Primary language:** Bengali (VO supplied, untouched)
+**Master:** 1920×1080, 25 fps, H.264 High + AAC 48 kHz stereo, −14 LUFS / −1.5 dBTP
+**Vertical:** 1080×1920, 25 fps, recomposed per scene (not a crop)
+**Thumbnail:** `thumbnail.jpg`, 1280×720
 
 ---
 
-## 1. CREATIVE CONCEPT
+## 1. THE TREATMENT
 
-### Main Concept
-A child's future is shaped not only by academic knowledge but also by values, character, discipline, and a caring educational environment.
+The film is cut as an **archive record** rather than a conventional school advert: a
+voice from Dhaka narrates over recovered prints, projector light and cutting-mat
+grids. Every image on screen is the school's own photograph — nothing is
+generated, no face is replaced, no facility is invented. The design language:
 
-This film presents **Darunnazat Model School and College** as an institution whose educational vision unites modern quality education with Islamic values and moral excellence.
+| Layer | What it does |
+|---|---|
+| **Palette** | Deep black, warm sepia archival, crimson `(198,33,42)`, amber-gold `(212,168,92)`, ivory `(238,231,216)` |
+| **Texture** | 8/16 mm sprocket rails, gate weave, dust, hairline scratches, halftone print grain, gold cutting-mat grid |
+| **Composition** | Paper prints pinned on a mat with photo corners, red-ink circle annotations, tracked uppercase English + bold Bengali display |
+| **Motion** | Slow Ken Burns, dip-to-black, 0.7–0.9 s chapter stabs landing in the narration gaps, RGB-split on cuts |
+| **Type** | Hind Siliguri (Bengali) + Bebas Neue / Montserrat (English), 100 % rendered in post |
+| **Sound** | D-minor felt piano motif, bowed strings, sub pulse, projector clicks, paper rustle, sub drops on every stab |
 
-### Core Message
-"আধুনিক মানসম্পন্ন শিক্ষার সঙ্গে ইসলামী আদর্শ ও নৈতিক শিক্ষার সমন্বয়।"
-
-### Campaign Tagline
-**"আধুনিক শিক্ষায় আলোকিত, ইসলামী আদর্শে সমৃদ্ধ।"**
-
-### Emotional Journey
-1. **Hope** — Every child carries a dream of a bright future.
-2. **Trust** — Parents seek a nurturing, principled institution.
-3. **Learning** — Modern education develops knowledge, thinking, and creativity.
-4. **Values** — Islamic principles, kindness, and character shape young lives.
-5. **Growth** — Students express talent, confidence, and joy.
-6. **Invitation** — Join Darunnazat Model School and College for Academic Year 2027.
-
----
-
-## 2. COMPLETE SCENE-BY-SCENE STORYBOARD
-
-### SCENE 01 — EVERY DREAM BEGINS WITH A CHILD
-**Timeline:** `00:00.0 – 00:07.0` (7.0 Seconds)  
-**Verified Asset:** `images/1.jpeg` (`IMG-01`)  
-**Purpose:** Emotional Hook
-
-**Visual Direction**
-Fade in from deep forest black onto two young boys at the red indoor slide directly in front of the colorful rainbow mural of Darunnazat Model School and College. Maintain natural skin tones, authentic expressions, and original attire (cream embroidered panjabi and white printed t-shirt).
-
-**Camera Movement**
-- Slow, eased cinematic push-in toward the boys' hopeful expressions while preserving the mural behind them.
-- 9:16 Vertical: Centered portrait push-in preserving both boys and the school mural above.
-
-**Bengali Voiceover (`00:01.30 – 00:05.76`)**
-"প্রতিটি শিশুর হৃদয়ে লুকিয়ে থাকে একটি সুন্দর ভবিষ্যতের স্বপ্ন।"
-
-**On-Screen Text (`00:01.6 – 00:06.4`)**
-**প্রতিটি স্বপ্নের একটি সুন্দর শুরু আছে...**
-
-**Audio Direction**
-Soft acoustic grand piano in D Major (`Dmaj9 → A/C#`) with warm ambient pad. Gentle, emotional narration.
+Hard rules honoured throughout: faces, clothing, hijab/caps and positions are the
+originals; achievements shown are only what the photographs document (`2nd`
+plaque, handmade flowers and rainbow); the `10.jpeg` space backdrop is used
+solely as a portrait backdrop and never claimed as a facility.
 
 ---
 
-### SCENE 02 — INTRODUCING THE INSTITUTION
-**Timeline:** `00:07.0 – 00:15.8` (8.8 Seconds)  
-**Verified Asset:** `images/6.jpeg` (`IMG-06`, preferred over duplicate `5.jpeg`; bottom camera date stamp cropped cleanly)  
-**Purpose:** Institutional Brand Introduction
+## 2. TIMELINE
 
-**Visual Direction**
-Present the group portrait of students in green uniforms, panjabis, white caps, and ID lanyards gathered on the green turf beneath the school mural reading **"DARUNNAZAT MODEL SCHOOL AND COLLEGE"**.
+### 00:00.0 – 00:06.2 · SCENE 01 — THE DREAM
+`images/1.jpeg` — two boys at the red slide under the school mural.
 
-**Camera Movement**
-- 16:9 Master: Smooth downward tilt from the school name mural across the smiling group (keeping sitting students above the lower-third title card; bottom date stamp cropped out).
-- 9:16 Vertical: Framed full-width portrait window in upper two-thirds with sleek emerald-and-gold institutional title card beneath so no student is obscured.
+Push-in from 1.24× to 1.02×, sepia archival grade, vignette, sprocket rails,
+header `01 · THE DREAM`. Lower third staggers in from `2.6 s`, crimson ring inks
+around the word **স্বপ্ন** at `5.0 s`.
 
-**Bengali Voiceover (`00:07.30 – 00:15.20`)**
-"সেই স্বপ্নকে সঠিক পথে এগিয়ে নিতে প্রয়োজন আধুনিক শিক্ষা, সুন্দর পরিবেশ ও সঠিক দিকনির্দেশনা।"
+VO `01.30–05.76` — *প্রতিটি শিশুর হৃদয়ে লুকিয়ে থাকে একটি সুন্দর ভবিষ্যতের স্বপ্ন।*
 
-**On-Screen Text (`00:08.8 – 00:15.2`)**
-`ADMISSION CAMPAIGN 2027`  
-**DARUNNAZAT MODEL SCHOOL AND COLLEGE**  
-**দারুননাজাত মডেল স্কুল অ্যান্ড কলেজ**
+### 00:06.2 – 00:07.3 · STAB 01 — THE INSTITUTION
+Outlined Bebas `01`, hairline sweep, `THE INSTITUTION` / প্রতিষ্ঠান, kicker
+`ADMISSION CAMPAIGN 2027`. Sub drop on the cut.
 
-**Audio Direction**
-Warm cello and bowed string ensemble enter softly beneath the piano (`Bm7 → Gmaj7`). Confident, welcoming narration.
+### 00:07.3 – 00:15.3 · SCENE 02 — THE ARCHIVE RECORD
+`images/6.jpeg` inside a CRT monitor (green phosphor, scanlines, bezel label
+`CRT 04 · ARCHIVE 2025`), flanked by the institutional title block:
+`ARCHIVE RECORD · DHAKA`, `DARUNNAZAT MODEL SCHOOL / AND COLLEGE`,
+দারুননাজাত মডেল স্কুল অ্যান্ড কলেজ, `ADMISSION CAMPAIGN 2027`, tagline.
+A red archive seal stamps in at `09.0 s`.
 
----
+VO `07.30–15.20` — *সেই স্বপ্নকে সঠিক পথে এগিয়ে নিতে প্রয়োজন আধুনিক শিক্ষা,
+সুন্দর পরিবেশ ও সঠিক দিকনির্দেশনা।*
 
-### SCENE 03 — MODERN QUALITY EDUCATION
-**Timeline:** `00:15.8 – 00:27.0` (11.2 Seconds)  
-**Verified Asset:** `images/4.jpeg` (`IMG-04`, bottom device watermark cropped cleanly)  
-**Purpose:** Academic Environment
+### 00:15.3 – 00:16.1 · STAB 02 — THE CLASSROOM
 
-**Visual Direction**
-Two seamless shots from the authentic classroom photograph showing boys in white caps and girls in white hijabs actively writing in their notebooks at green desks:
-- **Shot 3A (`00:15.8 – 00:20.8`):** Wide establishing classroom view with natural window daylight.
-- **Shot 3B (`00:20.8 – 00:27.0`):** Smooth cross-dissolve into a horizontal glide across the studying girls and boys.
+### 00:16.1 – 00:26.5 · SCENE 03 — THE EVIDENCE
+- **3A** `16.1–20.6` · `4.jpeg` full-frame dolly-in, `MODERN QUALITY EDUCATION` /
+  শিক্ষা শুধু পাঠ্যবইয়ের পাতায় সীমাবদ্ধ নয়.
+- **3B** `20.6–26.5` · cutting mat; `card_class` print at 0.285 W / 0.585 H with a
+  red ring on the classroom (source point 0.635, 0.640) and `CLASS IN SESSION ·
+  2025`; craft print at 0.655 W / 0.43 H with a ring on the rainbow artwork
+  (0.497, 0.742), caption `HANDMADE · FLOWERS & RAINBOW` and an ink arrow, plus
+  a classrooms/students/teachers index at 0.822 W. Closing line
+  **আগামীর সম্ভাবনা** circled at bottom centre.
 
-**Camera Movement**
-- 16:9 Master: Slow forward dolly-in (`3A`), followed by a gentle horizontal glide across the desks (`3B`).
-- 9:16 Vertical: Two clean portrait-recomposed classroom shots — girls studying (`3A`) transitioning smoothly to boys studying (`3B`).
+VO `16.10–26.44` — *আমরা বিশ্বাস করি, শিক্ষা শুধু পাঠ্যবইয়ের পাতায় সীমাবদ্ধ নয়।
+জ্ঞান, চিন্তাশক্তি ও সৃজনশীলতার বিকাশেই তৈরি হয় আগামীর সম্ভাবনা।*
 
-**Bengali Voiceover (`00:16.10 – 00:26.44`)**
-"আমরা বিশ্বাস করি, শিক্ষা শুধু পাঠ্যবইয়ের পাতায় সীমাবদ্ধ নয়। জ্ঞান, চিন্তাশক্তি ও সৃজনশীলতার বিকাশেই তৈরি হয় আগামীর সম্ভাবনা।"
+### 00:26.5 – 00:27.2 · STAB 03 — THE VALUES
 
-**On-Screen Text**
-- `00:16.2 – 00:20.5`: `MODERN QUALITY EDUCATION` / **আধুনিক ও মানসম্পন্ন শিক্ষা**
-- `00:20.9 – 00:26.3` (sequential kinetic reveal): **জ্ঞান  •  চিন্তাশক্তি  •  সৃজনশীলতা**
+### 00:27.2 – 00:36.0 · SCENE 04 — THE VALUES
+- **4A** `27.2–31.5` · `2.jpeg` (teacher steadying a smiling girl on the slide),
+  `ISLAMIC & MORAL VALUES` / ইসলামী আদর্শ ও নৈতিক মূল্যবোধ.
+- **4B** `31.5–36.0` · dark plate; values list revealed line by line —
+  নৈতিকতা / MORALITY · শিষ্টাচার / ETIQUETTE · মানবিকতা / HUMANITY.
 
-**Audio Direction**
-Bright acoustic piano motifs with soaring string harmonies (`D/F# → Gmaj7 → A`). Reassuring, clear narration.
+VO `27.20–35.96` — *পাশাপাশি ইসলামী আদর্শ, নৈতিক মূল্যবোধ, শিষ্টাচার ও মানবিক
+গুণাবলিতে শিক্ষার্থীদের গড়ে তোলার প্রত্যয় আমাদের।*
 
----
+### 00:36.0 – 00:36.7 · STAB 04 — THE PROOF
 
-### SCENE 04 — ISLAMIC VALUES AND MORAL EDUCATION
-**Timeline:** `00:27.0 – 00:36.4` (9.4 Seconds)  
-**Verified Asset:** `images/2.jpeg` (`IMG-02`)  
-**Purpose:** Moral Philosophy, Care, and Character
+### 00:36.7 – 00:46.1 · SCENE 05 — THE PROOF
+- **5A** `36.7–40.3` · `8.jpeg` as a pinned print with archival photo corners;
+  red ink ring on the `2nd` plaque (source 0.508, 0.632), caption
+  `THE AWARD · 2ND`. Only the documented award is named.
+- **5B** `40.3–43.7` · two prints on the mat: the five girls with handmade paper
+  flowers, and the rainbow artwork ringed at the plaque (0.497, 0.742).
+- **5C** `43.7–46.1` · `3.jpeg` — joyful queue at the slides, film-burn cut.
 
-**Visual Direction**
-Show the authentic photograph of the bearded institutional representative in white panjabi and white cap gently steadying children on the indoor play slide while a girl in a purple hijab smiles warmly. Islamic and moral values are communicated faithfully through genuine care, respectful attire, and narration/typography without fabricating undocumented religious rituals.
+VO `36.65–46.08` — *পড়াশোনার পাশাপাশি প্রতিভা বিকাশ, আত্মবিশ্বাস ও আনন্দময়
+শিক্ষাজীবনের মধ্য দিয়ে প্রতিটি শিশুকে এগিয়ে নেওয়ার প্রত্যাশা।*
 
-**Camera Movement**
-- 16:9 Master: Very gentle downward tilt & push-in keeping the teacher's white cap and smiling expression fully framed with headroom.
-- 9:16 Vertical: Full-frame portrait push-in encompassing teacher, smiling girl, and younger children.
+### 00:46.1 – 00:47.0 · STAB 05 — THE INVITATION
 
-**Bengali Voiceover (`00:27.20 – 00:35.96`)**
-"পাশাপাশি ইসলামী আদর্শ, নৈতিক মূল্যবোধ, শিষ্টাচার ও মানবিক গুণাবলিতে শিক্ষার্থীদের গড়ে তোলার প্রত্যয় আমাদের।"
+### 00:47.0 – 01:02.0 · SCENE 06 — THE INVITATION
+- **6A** `47.0–51.9` · `10.jpeg` split-frame: girls in green uniforms, white
+  hijabs and navy caps against the space backdrop. `ADMISSION CAMPAIGN 2027`,
+  ভর্তি চলছে ২০২৭ শিক্ষাবর্ষ, sub-line, and an index block
+  (`01 ADMISSION OPEN` / `02 ACADEMIC YEAR` / `03 GET IN TOUCH`).
+- **6B** `51.9–62.0` · end card: outlined `2027` under `ADMISSION CAMPAIGN 2027`,
+  ভর্তি চলছে ২০২৭ শিক্ষাবর্ষ, the full institutional name in both languages,
+  the tagline, and the approved contact placeholders
+  `[প্রতিষ্ঠানের ঠিকানা] · [অফিশিয়াল মোবাইল নম্বর]`
+  with `TO BE COMPLETED BEFORE BROADCAST`. Slow breathing push, tape-stop on the
+  score at `60.7 s`, dip to black.
 
-**On-Screen Text**
-- `00:27.3 – 00:31.3`: `ISLAMIC & MORAL VALUES` / **ইসলামী আদর্শ ও নৈতিক মূল্যবোধ**
-- `00:31.5 – 00:35.8`: **নৈতিকতা  |  শিষ্টাচার  |  মানবিক মূল্যবোধ**
-
-**Audio Direction**
-Heartfelt strings and warm cello counter-melody (`Em7 → Asus4 → A`). Sincere, respectful narration.
-
----
-
-### SCENE 05 — STUDENT DEVELOPMENT AND ACHIEVEMENT
-**Timeline:** `00:36.4 – 00:46.6` (10.2 Seconds)  
-**Verified Assets:** `images/8.jpeg` (`IMG-08`) → `images/7.jpeg` (`IMG-07`, right-edge prop cropped) → `images/3.jpeg` (`IMG-03`)  
-**Purpose:** Recognition, Creativity, Confidence, and Joy
-
-**Visual Direction**
-Three crisp, inspiring beats showcasing verified student life:
-1. **Beat 5A (`00:36.4 – 00:40.1` — `8.jpeg`):** Student in white hijab and green uniform receiving a documented `"2nd"` Academic Excellence award plaque at a formal prize-giving ceremony.
-2. **Beat 5B (`00:40.1 – 00:43.5` — `7.jpeg`):** Five girls in uniform displaying handmade paper flowers, rainbow artwork, and a framed greeting card before the school mural.
-3. **Beat 5C (`00:43.5 – 00:46.6` — `3.jpeg`):** Wide play-area moment of smiling children queuing joyfully on the slides beside the teacher and school mural.
-
-**Camera Movement**
-- 16:9 Master: Gentle push-in (`5A`), subtle horizontal pan avoiding the right-edge yellow prop (`5B`), upward reveal across slide & mural (`5C`).
-- 9:16 Vertical: Framed wide windows over ambient blurred canvas for `5A` and `5B` (keeping all people uncropped), full portrait framing for `5C`.
-
-**Bengali Voiceover (`00:36.65 – 00:46.08`)**
-"পড়াশোনার পাশাপাশি প্রতিভা বিকাশ, আত্মবিশ্বাস ও আনন্দময় শিক্ষাজীবনের মধ্য দিয়ে প্রতিটি শিশুকে এগিয়ে নেওয়ার প্রত্যাশা।"
-
-**On-Screen Text**
-- `00:36.7 – 00:39.8`: `STUDENT ACHIEVEMENT` / **প্রতিভার বিকাশ**
-- `00:40.3 – 00:43.2`: `CREATIVITY & CONFIDENCE` / **আত্মবিশ্বাস ও সৃজনশীলতা**
-- `00:43.7 – 00:46.2`: `JOYFUL LEARNING` / **আনন্দময় শিক্ষাজীবন**
-
-**Audio Direction**
-Uplifting orchestral pulse enters gently (`G → A → Bm7`) with warm harp shimmer transitions. Energetic, inspiring narration.
+VO `47.00–51.54` — *আপনার সন্তানের সুন্দর আগামী গড়ার যাত্রায় আমাদের সঙ্গে থাকুন।*
+VO `51.85–59.49` — *দারুননাজাত মডেল স্কুল অ্যান্ড কলেজে ২০২৭ শিক্ষাবর্ষে ভর্তি
+কার্যক্রমের বিস্তারিত জানতে আজই যোগাযোগ করুন।*
 
 ---
 
-### SCENE 06 — ADMISSION ANNOUNCEMENT 2027
-**Timeline:** `00:46.6 – 01:02.0` (15.4 Seconds)  
-**Verified Asset:** `images/10.jpeg` (`IMG-10` — highest resolution)  
-**Purpose:** Final Brand Message & Admission Call to Action
+## 3. VERTICAL 9:16
 
-**Visual Direction**
-- **Phase 6A (`00:46.6 – 00:51.4`):** Slow cinematic pull-out of eight confident girls in green uniforms, white hijabs, and navy caps in front of the decorative space backdrop (used strictly as an inspiring portrait backdrop, never claimed as a facility).
-- **Phase 6B (`00:51.4 – 01:02.0`):** Smoothly transition into the Forest Green & Warm Gold institutional end-card (over softly veiled students in 16:9; cleanly anchored below the feathered group portrait in 9:16) with clear contact placeholders and final tagline spotlight before fading to deep forest black.
-
-**Bengali Voiceover**
-- `00:47.00 – 00:51.54`: "আপনার সন্তানের সুন্দর আগামী গড়ার যাত্রায় আমাদের সঙ্গে থাকুন।"
-- `00:51.85 – 00:59.49`: "দারুননাজাত মডেল স্কুল অ্যান্ড কলেজে ২০২৭ শিক্ষাবর্ষে ভর্তি কার্যক্রমের বিস্তারিত জানতে আজই যোগাযোগ করুন।"
-
-**On-Screen Text**
-- **Phase 6A:** **ভর্তি চলছে  •  ২০২৭ শিক্ষাবর্ষ** / *আপনার সন্তানের সুন্দর আগামী গড়ার যাত্রায় আমাদের সঙ্গে থাকুন*
-- **Phase 6B:**
-  **ভর্তি চলছে  —  ২০২৭ শিক্ষাবর্ষ**  
-  **DARUNNAZAT MODEL SCHOOL AND COLLEGE**  
-  **দারুননাজাত মডেল স্কুল অ্যান্ড কলেজ**  
-  `ঠিকানা: [প্রতিষ্ঠানের ঠিকানা]`  
-  `যোগাযোগ: [অফিশিয়াল মোবাইল নম্বর]`  
-  **“আধুনিক শিক্ষায় আলোকিত, ইসলামী আদর্শে সমৃদ্ধ।”**
-
-**Audio Direction**
-Orchestral score reaches an uplifting emotional peak (`G → A → D/F# → Dmaj9`), settling into a warm final chord with delicate harp shimmer and smooth fade-out (`00:59.2 – 01:02.0`).
+Every scene is re-laid rather than centre-cropped: the CRT monitor gets its own
+info block underneath, scene 03 opens into a full-height mat, scene 04 puts the
+values under a short photo band, and the invitation becomes poster-style with the
+group photographs full-width and the type beneath. No student is cropped out and
+no type is smaller than 24 px at 1080 width.
 
 ---
 
-## 3. VISUAL CONTINUITY & QUALITY STANDARDS
+## 4. DELIVERABLES & QA
 
-- **Color Direction:** Consistent warm natural grading preserving authentic skin tones and uniform green (`#2F634A` / `#143828`), deep forest scrims (`#071911`), and warm gold typography accents (`#E8C266`).
-- **Identity Integrity:** Zero face replacement, zero fabricated students, zero added facilities, and zero distorted props or uniforms.
-- **Typography:** Rendered cleanly via HarfBuzz + FreeType using `NotoSansBengali` (variable weights instantiated cleanly), `Cormorant Garamond`, and `Plus Jakarta Sans` in post-production.
-- **Audio Balance:** Integrated loudness `-14 LUFS` with automatic sidechain ducking keeping Bengali narration crystal clear over the orchestral score.
+| File | Spec |
+|---|---|
+| `admission-campaign-2027-master.mp4` | 1920×1080 · 25 fps · 62.0 s · H.264 High / AAC 48 k stereo |
+| `admission-campaign-2027-vertical.mp4` | 1080×1920 · 25 fps · 62.0 s, same audio |
+| `thumbnail.jpg` | 1280×720, same grade and type system |
 
-**DARUNNAZAT MODEL SCHOOL AND COLLEGE**  
-**ADMISSION CAMPAIGN 2027**  
-**"আধুনিক শিক্ষায় আলোকিত, ইসলামী আদর্শে সমৃদ্ধ।"**
+- Loudness −14.0 LUFS integrated, true peak −1.5 dBTP, narration ducking the bed by
+  ≈0.68 on a 300 ms RMS envelope.
+- Every Bengali glyph is HarfBuzz-shaped by `film_lib`, never an image model.
+- Contact details remain placeholders until the institution supplies them.
