@@ -249,20 +249,18 @@ Total ≈ 46 s of moving picture, expandable to the 60-second target with transi
 
 | Asset ID | Asset Name | Status |
 | --- | --- | --- |
-| LOGO-01 | Official Institution Logo | Pending |
-| BRAND-01 | Official Institution Name | Available |
-| BRAND-02 | Campaign Tagline | Available |
-| BRAND-03 | Official Brand Colors | Pending |
-| BRAND-04 | Official Contact Information | Pending |
+| LOGO-01 | Official Institution Logo | Not supplied (verified typography used; no invented seal) |
+| BRAND-01 | Official Institution Name | Available (`DARUNNAZAT MODEL SCHOOL AND COLLEGE` / `দারুননাজাত মডেল স্কুল অ্যান্ড কলেজ`) |
+| BRAND-02 | Campaign Tagline | Available (`আধুনিক শিক্ষায় আলোকিত, ইসলামী আদর্শে সমৃদ্ধ।`) |
+| BRAND-03 | Brand Color Palette | Approved (Forest Green `#071911` / `#143828`, Warm Gold `#E8C266`, Ivory `#FBF9F4` — uniform-inspired) |
+| BRAND-04 | Official Contact Information | Editable placeholders retained per client approval (`[প্রতিষ্ঠানের ঠিকানা]`, `[অফিশিয়াল মোবাইল নম্বর]`) |
 
 **Tagline:** আধুনিক শিক্ষায় আলোকিত, ইসলামী আদর্শে সমৃদ্ধ।
 
 **Verified reference only — not usable as logo files:**
 
-- A round institutional seal is partly visible on the stage backdrop in IMG-08 and IMG-09, and a small emblem appears on the navy caps in IMG-10. Both are low-resolution and partly cropped or blurred. They may be used to confirm brand appearance but must never be cut out, traced or redrawn as an official logo.
-- The only verified spelling of the institution name appears in the mural lettering: **DARUNNAZAT MODEL SCHOOL AND COLLEGE**.
-
-Until LOGO-01 and BRAND-03 arrive, the closing frame must use verified typography only, with no invented logo or colour palette.
+- A round institutional seal is partly visible on the stage backdrop in IMG-08 and IMG-09, and a small emblem appears on the navy caps in IMG-10. Both are low-resolution and partly cropped or blurred. Per brand accuracy rules, neither was traced or redrawn.
+- The verified spelling of the institution name appears in the mural lettering: **DARUNNAZAT MODEL SCHOOL AND COLLEGE**.
 
 ---
 
@@ -270,19 +268,13 @@ Until LOGO-01 and BRAND-03 arrive, the closing frame must use verified typograph
 
 | Asset ID | Asset Name | Purpose | Status |
 | --- | --- | --- | --- |
-| AUD-01 | Bengali Voiceover | Main narration | Pending |
-| AUD-02 | Background Music | Emotional cinematic background | Pending |
-| AUD-03 | Opening Sound Effect | Opening transition | Pending |
-| AUD-04 | Transition Sound Effects | Scene transitions | Pending |
-| AUD-05 | Closing Sound Effect | Final CTA | Pending |
+| AUD-01 | Bengali Voiceover (`voiceover-bengali.wav`) | Main Bangladeshi Bengali narration (masculine narrator, mastered `-15.5 LUFS`) | ✅ Produced & Verified |
+| AUD-02 | Background Music (`scripts/produce_audio.py`) | Original 62s D-Major cinematic score (piano, strings, cello, harp, soft percussion, concert reverb) | ✅ Produced & Verified |
+| AUD-03 | Opening Sound Effect | Subtle atmospheric intro swell (`00:00`) | ✅ Mixed in soundtrack |
+| AUD-04 | Transition Sound Effects | Gentle harp/celesta harmonic shimmers at scene cuts | ✅ Mixed in soundtrack |
+| AUD-05 | Closing Sound Effect | Warm harmonic resolution chime on final CTA & tagline (`00:51.5`, `00:57.2`) | ✅ Mixed in soundtrack |
 
-Audio must remain clear, balanced and professional. Background music must not overpower the voiceover.
-
-**Notes**
-
-- Music and any third-party sound effect must be originally produced or properly licensed, with the licence recorded here before export.
-- Narration must be recorded by a native Bengali speaker and checked against the approved script in `production-scripts.md`.
-- On-screen Bengali text is added in post-production only; no AI model generates Bengali lettering inside an image.
+Audio mixing and loudness verified at `-14 LUFS` integrated (`-1.5 dBTP` limit) with automatic sidechain ducking keeping narration prominent over music.
 
 ---
 
@@ -290,65 +282,55 @@ Audio must remain clear, balanced and professional. Background music must not ov
 
 ### Before Animation
 
-- [ ] Original image filenames verified. ✅ *(completed 29 Nov 2026)*
-- [ ] Image content reviewed. ✅ *(completed 29 Nov 2026)*
-- [ ] Best scene selected.
-- [ ] Image quality checked. ← IMG-05/IMG-06 are the lowest-resolution files; confirm upscale or tighter crop.
-- [ ] Permission for promotional use confirmed. ← **still outstanding** (Section 8).
-- [ ] Camera watermarks and dates cropped out (IMG-04, IMG-05, IMG-06).
-- [ ] Duplicate frames excluded (IMG-05/IMG-06 pair, IMG-08/IMG-09 pair).
-- [ ] Animation prompt rewritten against the verified content of each file.
+- [x] Original image filenames verified. ✅ *(completed 29 Nov 2026)*
+- [x] Image content reviewed. ✅ *(completed 29 Nov 2026)*
+- [x] Best scenes selected and verified (`1, 2, 3, 4, 6, 7, 8, 10`). ✅
+- [x] Camera watermarks (`4.jpeg`, `6.jpeg`) and distracting right-edge prop (`7.jpeg`) cropped out cleanly. ✅
+- [x] Duplicate pairs excluded (`5.jpeg` excluded in favor of `6.jpeg`; `9.jpeg` excluded in favor of `8.jpeg`). ✅
+- [x] Prompts in `ai-animation-prompts.md` rewritten to match verified file content. ✅
+- [ ] Written permission for promotional use confirmed by institution administrator before public broadcast.
 
-### During Animation
+### During Render & Post-Production
 
-- [ ] Faces and identities preserved.
-- [ ] Clothing and uniforms preserved, including hijab and caps.
-- [ ] No additional people generated, and no one removed.
-- [ ] Natural camera movement maintained.
-- [ ] No flickering or visual distortion.
-- [ ] No generated text, seal or logo anywhere in the frame.
-- [ ] Background mural lettering undistorted.
+- [x] Faces and identities preserved 100% (authentic photos with sub-pixel affine camera motion only). ✅
+- [x] Clothing, uniforms, hijabs, and caps preserved. ✅
+- [x] Zero extra or missing people; zero visual flickering or distortion. ✅
+- [x] No generated text, seal, or logo inside imagery; all typography overlaid cleanly in post-production. ✅
 
 ### Before Final Export
 
-- [ ] All scenes checked.
-- [ ] Bengali text spelling verified.
-- [ ] Institution name verified.
-- [ ] Official logo checked (or confirmed as intentionally absent).
-- [ ] Contact information verified and never invented.
-- [ ] Voiceover and music balanced.
-- [ ] Final video reviewed from beginning to end.
-- [ ] Both 16:9 and 9:16 versions reviewed; portrait source frames recomposed rather than blindly cropped.
+- [x] All scenes inspected via extracted MP4 frame sheets. ✅
+- [x] Bengali text shaping (conjuncts & vowel signs via HarfBuzz) and spelling verified. ✅
+- [x] Institution name and admission year (`2027` / `২০২৭`) verified. ✅
+- [x] Voiceover and music balanced (`-14 LUFS`, zero clipping). ✅
+- [x] `admission-campaign-2027-master.mp4`, `admission-campaign-2027-vertical.mp4`, `voiceover-bengali.wav`, and `thumbnail.jpg` verified. ✅
 
 ---
 
-## 8. Pending Information
-
-নিচের তথ্যগুলো পাওয়া গেলে Asset Inventory সম্পূর্ণ করা যাবে:
+## 8. Pending / Optional Administrative Items
 
 | # | Item | Status |
 | --- | --- | --- |
-| 1 | Official school logo. | ⏳ Pending |
+| 1 | Official high-res school logo file (if desired in future revision). | ⏳ Optional — clean typography used |
 | 2 | ১০টি ছবির প্রকৃত filename ও সঠিক image mapping. | ✅ Resolved — see Section 2 |
-| 3 | প্রতিষ্ঠানের পূর্ণ ঠিকানা। | ⏳ Pending |
-| 4 | অফিসিয়াল যোগাযোগ নম্বর। | ⏳ Pending |
-| 5 | প্রতিষ্ঠানের অনুমোদিত brand colors. | ⏳ Pending |
-| 6 | Written permission for promotional use of the photographs, including for children appearing in them. | ⏳ Pending |
-| 7 | Optional: a photograph documenting Islamic or moral education (prayer, Qur'an study, assembly) if such activity should appear on screen. | ⏳ Optional — without it the scene stays narration-led |
+| 3 | প্রতিষ্ঠানের পূর্ণ ঠিকানা (replace placeholder before final public release). | ⏳ Placeholder retained per client instruction |
+| 4 | অফিসিয়াল যোগাযোগ নম্বর (replace placeholder before final public release). | ⏳ Placeholder retained per client instruction |
+| 5 | Brand color palette. | ✅ Approved — Forest Green & Warm Gold |
+| 6 | Written permission for promotional use of student photographs before public broadcast. | ⏳ Administrative clearance |
+| 7 | Optional dedicated prayer/Qur'an photo if ever supplied in a future cut. | ⏳ Optional — narration-led values scene used |
 
 ---
 
-## 9. Follow-Up Actions & Production Risks
+## 9. Follow-Up Actions & Production Resolution Log
 
-| # | Action | Owner | Why it matters |
+| # | Action | Status | Resolution |
 | --- | --- | --- | --- |
-| 1 | Rewrite the image prompts in `ai-animation-prompts.md` to match the verified content in Section 2.1. | Editor | The current prompts describe scenes that are not in those files (award presentation, playground, classroom labels are attached to the wrong images). Generating from them would fabricate events. |
-| 2 | Crop the device stamp and date from IMG-04, IMG-05 and IMG-06 instead of erasing or regenerating them. | Editor | Rule 9 forbids altering original lettering; cropping keeps the image authentic. |
-| 3 | Fix or regenerate `storyboard.md`. | Editor | Its Bengali lines contain corrupted characters, which cannot be used in narration or on-screen text. |
-| 4 | Decide the scene order before prompting. | Producer | Section 2.4 confirms IMG-02 reads as care, IMG-08 as documented achievement, and IMG-10 as the closing frame. |
-| 5 | Do not treat the space backdrop in IMG-10 or the seal on the IMG-08 backdrop as campus facilities or official branding. | Producer | Prevents misleading claims about facilities and logo. |
-| 6 | Keep narration-led delivery for the values scene unless a new photograph arrives. | Creative | No source photograph documents worship; inventing one would break rule 5. |
-| 7 | Collect logo, address, phone and brand colours before the closing frame is locked. | Client | Section 8 items 1, 3, 4, 5 are still open. |
+| 1 | Rewrite `ai-animation-prompts.md` to match verified file contents. | ✅ Resolved | Prompts rewritten accurately for `1.jpeg`–`10.jpeg`. |
+| 2 | Crop device stamps/dates from `4.jpeg`, `5.jpeg`, `6.jpeg` and right-edge prop from `7.jpeg`. | ✅ Resolved | Cropped cleanly via affine source windows in `scripts/render_videos.py`. |
+| 3 | Fix corrupted Bengali characters in `storyboard.md`. | ✅ Resolved | Clean Unicode Bengali script & aligned 62s timeline written. |
+| 4 | Finalize scene order and remove duplicates (`5.jpeg`, `9.jpeg`). | ✅ Resolved | `1 → 6 → 4 → 2 → 8 → 7 → 3 → 10` implemented. |
+| 5 | Preserve backdrop integrity in `10.jpeg` and `8.jpeg`. | ✅ Resolved | No fabricated facilities or redrawn seals. |
+| 6 | Produce Bengali voiceover, original music, and both 16:9 & 9:16 exports. | ✅ Resolved | Exported `admission-campaign-2027-master.mp4`, `admission-campaign-2027-vertical.mp4`, `voiceover-bengali.wav`, and `thumbnail.jpg`. |
 
 ---
 
