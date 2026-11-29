@@ -342,7 +342,7 @@ Expected outputs:
 1. `admission-campaign-2027-master.mp4` — Main 16:9 video.
 2. `admission-campaign-2027-vertical.mp4` — 9:16 social media version.
 3. `voiceover-bengali.wav` — Final Bengali narration.
-4. `production-script.md` — Final scene-by-scene script.
+4. `production-scripts.md` — Final scene-by-scene production script and Bengali voiceover.
 5. `ai-animation-prompts.md` — Individual image animation prompts.
 6. `thumbnail.jpg` — Promotional video thumbnail.
 
