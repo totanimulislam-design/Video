@@ -345,6 +345,7 @@ Expected outputs:
 4. `production-scripts.md` — Final scene-by-scene production script and Bengali voiceover.
 5. `ai-animation-prompts.md` — Individual image animation prompts.
 6. `thumbnail.jpg` — Promotional video thumbnail.
+7. `asset-inventory.md` — Verified register of all image, logo, branding and audio assets with scene mapping.
 
 ### Export Specifications
 
