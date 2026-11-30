@@ -204,13 +204,72 @@ def reveal(sprite, u, soft=70, direction="l", alpha=1.0):
     return sp
 
 
-def fade_up(canvas, sprite, x, y, u, dist=16, anchor="tl", alpha=1.0):
+def fade_up(canvas, sprite, x, y, u, dist=28, anchor="tl", alpha=1.0):
     if u <= 0:
         return
     sp = sprite
-    y2 = y + (1 - ease_out(u, 3.0)) * dist
-    a = clamp01(u / 0.55) * alpha
+    e = ease_out(clamp01(u), 3.0)
+    y2 = y + (1.0 - e) * dist
+    a = clamp01(u / 0.5) * alpha
     paste(canvas, sp, x, y2, a, anchor)
+
+
+def anim_rule(canvas, x, y, w_full, u, h=3, color=CRIMSON, alpha=1.0):
+    if u <= 0 or w_full <= 0 or alpha <= 0:
+        return
+    w_now = int(round(w_full * ease_out(clamp01(u), 2.6)))
+    if w_now > 0:
+        ImageDraw.Draw(canvas).rectangle([x, y, x + w_now, y + h], fill=(*color, int(255 * alpha)))
+
+
+def anim_headline(canvas, lines, x, y, t, t_in=0.0, px=60, font="bn_bold", gap=1.34,
+                  align="l", stagger=0.14, dist=34, dur=0.55, alpha=1.0, anchor="tl"):
+    """Animate each line of a headline with staggered slide-up + fade-in + subtle drift."""
+    sprites = [TYPE.get(text, font, px, color, glow=glow, glow_r=16) for text, color, glow in lines]
+    if not sprites:
+        return 0, 0
+    g = int(px * (gap - 1.0))
+    w = max(s.width for s in sprites)
+    h = sum(s.height for s in sprites) + g * (len(sprites) - 1)
+    cy = y
+    if anchor in ("mc", "bc", "tc"):
+        cy = y - (h // 2 if anchor == "mc" else (h if anchor == "bc" else 0))
+    for i, s in enumerate(sprites):
+        u = clamp01((t - t_in - i * stagger) / dur)
+        if u > 0:
+            e = ease_out(u, 2.8)
+            drift = -2.0 * clamp01((t - t_in - i * stagger) / 3.0)
+            yy = cy + (1.0 - e) * dist + drift
+            a = clamp01(u / 0.45) * alpha
+            if align == "c":
+                xx = x - s.width // 2 if anchor in ("mc", "tc", "bc") else x + (w - s.width) // 2
+            else:
+                xx = x
+            paste(canvas, s, xx, yy, a, "tl")
+        cy += s.height + g
+    return w, h
+
+
+def anim_one_line(canvas, parts, x, y, t, t_in=0.0, px=58, font="bn_bold", gap=18,
+                  stagger=0.12, dist=26, dur=0.45, alpha=1.0, anchor="tl"):
+    """Animate each part of a single-line phrase sequentially."""
+    sprites = [TYPE.get(text, font, px, color, glow=gl, glow_r=16) for text, color, gl in parts]
+    if not sprites:
+        return 0, 0
+    H = max(s.height for s in sprites)
+    W = sum(s.width for s in sprites) + gap * (len(sprites) - 1)
+    ox = x - (W // 2 if anchor in ("mc", "tc", "bc") else (W if anchor in ("tr", "br") else 0))
+    oy = y - (H // 2 if anchor == "mc" else (H if anchor in ("bl", "br", "bc") else 0))
+    cx = ox
+    for i, s in enumerate(sprites):
+        u = clamp01((t - t_in - i * stagger) / dur)
+        if u > 0:
+            e = ease_out(u, 2.8)
+            yy = oy + (H - s.height) + (1.0 - e) * dist
+            a = clamp01(u / 0.45) * alpha
+            paste(canvas, s, cx, yy, a, "tl")
+        cx += s.width + gap
+    return W, H
 
 
 # ---------------------------------------------------------------------------
@@ -311,16 +370,23 @@ def header(canvas, lay, num, title, right, alpha=1.0, y=None):
 
 
 def lower_third(canvas, lay, sprites, y_bottom=None, x=None, rule_w=56, gap=16, alpha=1.0,
-                anchor="bl", draw_rule=True):
+                anchor="bl", draw_rule=True, t=None, t_in=0.0, stagger=0.13, dur=0.50, dist=26):
     x = lay.mx if x is None else x
     y_bottom = (lay.H - 96 if not lay.V else lay.H - 150) if y_bottom is None else y_bottom
     total = sum(s.height for s in sprites) + gap * (len(sprites) - 1)
     y = y_bottom - total
     if draw_rule:
-        rule(canvas, x, y - 26, rule_w, 3, CRIMSON, alpha)
+        if t is not None:
+            anim_rule(canvas, x, y - 26, rule_w, (t - t_in) / 0.45, 3, CRIMSON, alpha)
+        else:
+            rule(canvas, x, y - 26, rule_w, 3, CRIMSON, alpha)
     cy = y
-    for s in sprites:
-        paste(canvas, s, x, cy, alpha, anchor=anchor if anchor != "bl" else "tl")
+    for i, s in enumerate(sprites):
+        if t is not None:
+            u = clamp01((t - t_in - i * stagger) / dur)
+            fade_up(canvas, s, x, cy, u, dist=dist, anchor=anchor if anchor != "bl" else "tl", alpha=alpha)
+        else:
+            paste(canvas, s, x, cy, alpha, anchor=anchor if anchor != "bl" else "tl")
         cy += s.height + gap
     return y
 
